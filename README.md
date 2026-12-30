@@ -66,7 +66,3 @@ Interested in Artificial Intelligence, Machine Learning and Data Science.
 </p>
 
 ---
-
-<p align="center">
-  <i>Building today what I want to understand tomorrow.</i>
-</p>
